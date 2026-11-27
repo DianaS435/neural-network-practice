@@ -1,0 +1,15 @@
+{
+  "files": 12,
+  "augmented_shape": [
+    48,
+    64,
+    64,
+    3
+  ],
+  "readers": 3,
+  "processes": 2,
+  "sequential_seconds": 0.012478852000185725,
+  "parallel_seconds": 0.962068833000103,
+  "speedup": 0.012970851535925797,
+  "identical_results": true
+}
